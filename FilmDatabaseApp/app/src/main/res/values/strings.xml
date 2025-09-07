@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FilmDatabaseApp</string>
+
+    <string-array name="background_color_names">
+        <item>White</item>
+        <item>Light Gray</item>
+        <item>Light Blue</item>
+    </string-array>
+
+    <string-array name="background_color_values">
+        <item>#FFFFFF</item>
+        <item>#D3D3D3</item>
+        <item>#ADD8E6</item>
+    </string-array>
+</resources>

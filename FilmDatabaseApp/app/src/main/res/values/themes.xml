@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.FilmDatabaseApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- This disables the default ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.FilmDatabaseApp" parent="Base.Theme.FilmDatabaseApp" />
+</resources>

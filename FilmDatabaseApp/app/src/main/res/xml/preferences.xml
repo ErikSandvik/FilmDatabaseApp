@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ListPreference
+        android:key="background_color"
+        android:title="Choose Background Color"
+        android:defaultValue="white"
+        android:entries="@array/background_color_names"
+        android:entryValues="@array/background_color_values"
+        android:dialogTitle="Select Background Color" />
+</PreferenceScreen>
